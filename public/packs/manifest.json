@@ -1,0 +1,18 @@
+{
+  "application.js": "/packs/application-179e62f82e60f2eb538f.js",
+  "application.js.map": "/packs/application-179e62f82e60f2eb538f.js.map",
+  "consumer.js": "/packs/consumer-179e62f82e60f2eb538f.js",
+  "my_component.js": "/packs/my_component-179e62f82e60f2eb538f.js",
+  "entrypoints": {
+    "application": {
+      "js": [
+        "/packs/application-179e62f82e60f2eb538f.js",
+        "/packs/consumer-179e62f82e60f2eb538f.js",
+        "/packs/my_component-179e62f82e60f2eb538f.js"
+      ],
+      "js.map": [
+        "/packs/application-179e62f82e60f2eb538f.js.map"
+      ]
+    }
+  }
+}
